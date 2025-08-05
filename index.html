@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <style>
+        *{
+            margin: 0px;
+            padding:  0px;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            overflow-x: hidden;
+        }
+
+        /* Navbar Style */
+
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: black;
+            color: white;
+        }
+        .logo{
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav_links{
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .nav_links a{
+            color: rgb(211, 211, 211);
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .nav_links a:hover{
+            color: aqua;
+        }
+        .book_now{
+            background-color: rgba(6, 62, 37, 0.903);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 15px;
+            cursor: pointer; 
+        }
+        .section{
+            background-image: url('image1');
+            
+        }
+        
+    
+    </style>
+
+
+</head>
+<body>
+
+    <nav>
+        <div class="logo">My Logo</div>
+
+
+            <div class="nav_links">
+
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Contact</a>
+
+            <button class="book_now">Book Now</button>
+        </div>
+    </nav>
+
+    <section class="section">
+        <h1>Java</h1>
+        <h1>Python</h1>
+        <h1>JavaScript</h1>
+        
+    </section>
+
+
+   
+    
+
+
+
+</body>
+</html>
